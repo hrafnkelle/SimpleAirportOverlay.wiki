@@ -1,4 +1,4 @@
-Get the latest version from the Release section of this repo. There should be a zip file there that contains an .exe that you run.
+Get the latest version from the [release section](https://github.com/hrafnkelle/SimpleAirportOverlay/releases) of this repo. There should be a zip file there that contains an .exe that you run.
 
 When you run it you will get a new icon in your systray
 
