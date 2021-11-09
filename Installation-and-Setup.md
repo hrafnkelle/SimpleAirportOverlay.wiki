@@ -1,6 +1,8 @@
-The nearest airport is the written to a file. If you create a Text source in OBS and point it to that file you can have the code for the nearest airport always showing on your screen.
+Get the latest version from the Release section of this repo. There should be a zip file there that contains an .exe that you run.
 
 When you run it you will get a new icon in your systray
+
+The nearest airport is the written to a file. If you create a Text source in OBS and point it to that file you can have the code for the nearest airport always showing on your screen.
 
 It will create a closestairports.txt file that you can point OBS to
 
